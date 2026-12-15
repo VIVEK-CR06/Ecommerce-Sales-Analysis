@@ -74,19 +74,19 @@ The dataset is synthetic and intended for educational and portfolio purposes.
 
 ### Page 1 – Executive Overview
 
-![Executive Overview](POWER%20BI/Screenshots/Screenshot%202026-12-15%20160026.png)
+![Executive Overview](<POWER BI/Screenshots/Executive Overview.png>)
 
 ### Page 2 – Product Analysis
 
-![Product Analysis](POWER%20BI/Screenshots/Screenshot%202026-12-15%20160057.png)
+![Product Analysis](<POWER BI/Screenshots/Product Analysis.png>)
 
 ### Page 3 – Customer Analysis
 
-![Customer Analysis](POWER%20BI/Screenshots/Screenshot%202026-12-15%20160125.png)
+![Customer Analysis](<POWER BI/Screenshots/Customer Analysis.png>)
 
 ### Page 4 – Payments & Refunds Analysis
 
-![Payments & Refunds Analysis](POWER%20BI/Screenshots/Screenshot%202026-12-15%20160152.png)
+![Payments & Refunds Analysis](<POWER BI/Screenshots/Payments & Refunds Analysis.png>)
 
 ## 📈 Key Business Metrics
 
