@@ -1,0 +1,4 @@
+payment_method,successful_payments,payment_value
+card,69853,45777158.43
+paypal,19434,12618864.73
+bank_transfer,7737,5062539.51

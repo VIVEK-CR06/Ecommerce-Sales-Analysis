@@ -1,0 +1,11 @@
+customer_id,customer_segment,total_orders,total_spending
+C000758,small_business,14,13836.62
+C000250,consumer,10,12671.47
+C000221,consumer,12,11881.14
+C003038,small_business,9,11787.08
+C001273,consumer,10,11759.52
+C000947,consumer,11,11692.56
+C005454,small_business,12,11539.62
+C000892,consumer,14,11428.49
+C007319,small_business,10,11348.12
+C003717,consumer,13,11259.58

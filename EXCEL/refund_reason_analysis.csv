@@ -1,0 +1,5 @@
+refund_reason,total_refunds,total_refund_amount
+damaged,2039,845807.01
+duplicate,1995,846798.68
+customer_return,1993,884581.64
+late_delivery,1883,810715.32
